@@ -147,7 +147,7 @@ ORDER BY TotalProdutos DESC;
 ## 📁 Estrutura do Projeto
 
 ```test
-ecommerce-db/
+Sistema-de-E-commerce---Banco-de-Dados/
 ├── 📄 README.md
 ├── 🗃️ script-criacao.sql
 ├── 📊 queries-analise.sql
